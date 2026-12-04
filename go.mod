@@ -3,9 +3,9 @@ module github.com/RhythmShahriar/tuner
 go 1.27.3
 
 require (
-	github.com/RhythmShahriar/rhythm v0.8.0
-	github.com/charmbracelet/huh v1.0.0
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/RhythmShahriar/rhythm v0.9.0
+	github.com/charmbracelet/huh v1.0.1
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/charmbracelet/x/term v0.2.2
 	github.com/muesli/termenv v0.16.0
 	gopkg.in/yaml.v3 v3.0.1
